@@ -101,7 +101,14 @@ With `SEED_DEMO=true` (the default) the script mints eight pieces to the deploye
 
 ## Deployments (Base Sepolia)
 
-_Filled in after deployment._
+| Contract | Address |
+|---|---|
+| NocturneNFT | [`0x63eb590D9fcbeb5Cf5dD89044d7805D0E8480d95`](https://sepolia.basescan.org/address/0x63eb590D9fcbeb5Cf5dD89044d7805D0E8480d95#code) |
+| NocturneRenderer | [`0x3FdD9c5fB1Fb51e09d782cd4C28231d2ff4f9826`](https://sepolia.basescan.org/address/0x3FdD9c5fB1Fb51e09d782cd4C28231d2ff4f9826#code) |
+| NocturneMarket | [`0x7cE8433404764a710Ef278fD348878dAF034d051`](https://sepolia.basescan.org/address/0x7cE8433404764a710Ef278fD348878dAF034d051#code) |
+| NocturneStaking | [`0xe4CB07Ad83DA353c53d6abD43C3f2CE680795aBB`](https://sepolia.basescan.org/address/0xe4CB07Ad83DA353c53d6abD43C3f2CE680795aBB#code) |
+| StardustToken | [`0x45d9361A4AaCA0CD72D45782Bd438A4db5dC8313`](https://sepolia.basescan.org/address/0x45d9361A4AaCA0CD72D45782Bd438A4db5dC8313#code) |
+| EthFaucet | [`0xde586CD2613846132F2F6396DC8514B118f079FC`](https://sepolia.basescan.org/address/0xde586CD2613846132F2F6396DC8514B118f079FC#code) |
 
 ## Security notes
 

@@ -4,14 +4,14 @@ export const CHAIN_ID = 84532; // Base Sepolia
 export const EXPLORER = "https://sepolia.basescan.org";
 export const REPO_URL = "https://github.com/0xAmirsadegh/nocturne-nft";
 
-/** Filled in after deployment (see the README's Deployments table). */
+/** Base Sepolia deployment (see the README's Deployments table). */
 export const ADDRESSES = {
-  renderer: "0x0000000000000000000000000000000000000000",
-  nft: "0x0000000000000000000000000000000000000000",
-  market: "0x0000000000000000000000000000000000000000",
-  dust: "0x0000000000000000000000000000000000000000",
-  staking: "0x0000000000000000000000000000000000000000",
-  faucet: "0x0000000000000000000000000000000000000000",
+  renderer: "0x3FdD9c5fB1Fb51e09d782cd4C28231d2ff4f9826",
+  nft: "0x63eb590D9fcbeb5Cf5dD89044d7805D0E8480d95",
+  market: "0x7cE8433404764a710Ef278fD348878dAF034d051",
+  dust: "0x45d9361A4AaCA0CD72D45782Bd438A4db5dC8313",
+  staking: "0xe4CB07Ad83DA353c53d6abD43C3f2CE680795aBB",
+  faucet: "0xde586CD2613846132F2F6396DC8514B118f079FC",
 } as const;
 
 export const nftAbi = parseAbi([
@@ -71,7 +71,7 @@ export const staking = { address: ADDRESSES.staking, abi: stakingAbi } as const;
 export const dust = { address: ADDRESSES.dust, abi: dustAbi } as const;
 export const faucet = { address: ADDRESSES.faucet, abi: faucetAbi } as const;
 
-export const DEPLOYED = ADDRESSES.nft !== "0x0000000000000000000000000000000000000000";
+export const DEPLOYED = (ADDRESSES.nft as string) !== "0x0000000000000000000000000000000000000000";
 
 /** Mirrors NocturneRenderer's trait names. */
 export const TRAITS = {
