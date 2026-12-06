@@ -1,5 +1,5 @@
 import { useAccount, useReadContract } from "wagmi";
-import { DEPLOYED, dust, staking } from "../contracts";
+import { ADDRESSES, DEPLOYED, dust, staking } from "../contracts";
 import { fmt } from "../format";
 import type { Stats } from "../useNocturne";
 import { useWallet } from "../useNocturne";
@@ -7,6 +7,7 @@ import { useNow } from "../useNow";
 import { useTx } from "../useTx";
 import { useWrite } from "../useWrite";
 import { TxStatus } from "./TxStatus";
+import { AddTokenButton } from "./AddTokenButton";
 
 export function StakePanel({ stats, ready }: { stats: Stats; ready: boolean }) {
   const { address } = useAccount();
@@ -66,6 +67,7 @@ export function StakePanel({ stats, ready }: { stats: Stats; ready: boolean }) {
           <span> DUST</span>
         </p>
         <p className="muted small">In your wallet: {fmt(dustBalance as bigint | undefined, 2)} DUST</p>
+        <AddTokenButton address={ADDRESSES.dust} symbol="DUST" />
         <button
           className="btn btn-primary btn-block"
           onClick={() => tx.run(() => write({ ...staking, functionName: "claim" }))}
