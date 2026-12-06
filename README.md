@@ -10,6 +10,14 @@
 
 > Demo project. Nocturne is a fictional collection deployed on Base Sepolia testnet for demonstration only. Not audited; do not use with real funds without an independent security review.
 
+<p align="center">
+  <img src="docs/art/nocturne-1.svg" width="24%" alt="Nocturne #1: Polar palette, waxing gibbous moon, hills" />
+  <img src="docs/art/nocturne-3.svg" width="24%" alt="Nocturne #3: Dusk palette, waning crescent, sea with the moon's reflection" />
+  <img src="docs/art/nocturne-6.svg" width="24%" alt="Nocturne #6: Ember palette, waning crescent, hills" />
+  <img src="docs/art/nocturne-9.svg" width="24%" alt="Nocturne #9: Aurora palette, waxing crescent, peaks" />
+</p>
+<p align="center"><sub>Real tokens, read straight from the contract with <a href="script/export-art.sh"><code>script/export-art.sh</code></a>.</sub></p>
+
 ---
 
 ## What it does
